@@ -1,7 +1,7 @@
     # VocalLog Mac @ IK1APW Emanuele
 
 **Accessible Ham Radio Station Log for macOS Silicon with Built-in Speech Synthesis (IT / EN)**  
-**Log di Stazione Radioamatoriale Accessibile per macOS con Sintesi Vocale Integrata (IT / EN)**
+**Log di Stazione Radioamatoriale Accessibile per macOS Silicon con Sintesi Vocale Integrata (IT / EN)**
 
 [English](#-english) | [Italiano](#-italiano)
 
