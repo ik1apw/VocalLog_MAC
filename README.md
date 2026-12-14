@@ -6,6 +6,8 @@ English | Italiano
 🇬🇧 English
 VocalLog Mac is a lightweight, keyboard-driven amateur radio logging software for macOS designed specifically for blind and visually impaired operators (OM/YL), as well as anyone looking for a fast, voice-assisted station log.
 It works natively with zero-configuration SQLite (`.db`) databases—requiring no external database drivers—and integrates macOS's native speech synthesis (`say`) so it works out-of-the-box with system voices, instant speech interruption, and full VoiceOver compatibility.
+
+
 ✨ Key Features
 Bilingual Interface & Auto-Voice Switch (IT / EN): Automatically detects your macOS language on first launch and switches both the UI and the native macOS speech voice between Italian and English on the fly (`F4`).
 100% Keyboard Accessible: Full navigation via `Tab`, `Shift+Tab`, arrow keys, and standard macOS menu shortcuts (`Cmd` or `Ctrl`).
@@ -17,6 +19,7 @@ Awards, Contests & Windows Migration (`Cmd + E` / `Cmd + I`): Filter QSOs by awa
 Automatic Backups: Creates a timestamped backup copy in the `Backup_Log` subfolder every time you open a database.
 ⌨️ Keyboard Shortcuts
 (Note: Both `Command (⌘)` and `Control` work for main shortcuts).
+
 Shortcut	Action
 `Cmd + N`	Create a new empty station log database (`.db`)
 `Cmd + O`	Open an existing station database (`.db`)
@@ -31,6 +34,7 @@ Shortcut	Action
 `Cmd + M`	Mute / Unmute built-in speech synthesis
 `Ctrl + Left / Right`	Spell text character by character inside any input box
 `ESC`	Immediately stop ongoing speech (or close modal dialogs)
+
 🚀 Getting Started (macOS App)
 Download `VocalLog_Mac.zip` from the Releases page and unzip it.
 Move `VocalLog_Mac.app` into your Applications folder.
@@ -40,9 +44,11 @@ Alternatively, open Terminal and run: `xattr -cr /Applications/VocalLog_Mac.app`
 Full Keyboard Navigation Tip: On macOS, press `Ctrl + F7` (or enable Keyboard Navigation in System Settings > Keyboard) so the `Tab` key cycles through all buttons and checkboxes as well as text fields.
 Press `Cmd + N` to create a new empty `.db` log, or `Cmd + O` to open an existing one.
 ---
+
 🇮🇹 Italiano
 VocalLog Mac è un programma leggero e interamente navigabile da tastiera per la gestione del log di stazione radioamatoriale su macOS, progettato per operatori non vedenti e ipovedenti (OM/YL) e per chiunque desideri un log rapido con supporto vocale integrato.
 Utilizza nativamente database SQLite (`.db`) — senza richiedere driver esterni — e integra la sintesi vocale nativa di macOS (`say`) per funzionare subito con le voci di sistema, l'interruzione istantanea del parlato e la piena compatibilità con VoiceOver.
+
 ✨ Caratteristiche Principali
 Interfaccia Bilingue e Cambio Voce Automatico (IT / EN): Rileva automaticamente la lingua di macOS al primo avvio e permette di passare istantaneamente dall'Italiano all'Inglese (`F4`), aggiornando anche la voce di sintesi.
 100% Accessibile da Tastiera: Navigazione completa tramite `Tab`, `Shift+Tab`, frecce direzionali e scorciatoie da tastiera (`Cmd` o `Ctrl`).
@@ -68,6 +74,7 @@ Tasto / Combinazione	Funzione
 `Cmd + M`	Attiva / Disattiva (Muto) la sintesi vocale integrata
 `Ctrl + Freccia Sx / Dx`	Legge il testo lettera per lettera dentro qualsiasi casella
 `ESC`	Ferma immediatamente la voce mentre parla (o chiude le finestre)
+
 🚀 Avvio Rapido (Applicazione macOS)
 Scarica `VocalLog_Mac.zip` dalla sezione Releases ed estrai il file.
 Trascina `VocalLog_Mac.app` nella cartella Applicazioni del Mac.
