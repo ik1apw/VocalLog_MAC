@@ -1,4 +1,30 @@
+## 🍎 Download e Avvio su macOS / Download & First Launch on macOS
 
+### 🇮🇹 Italiano
+Nella pagina **Releases** sono disponibili due versioni compilate per macOS (compatibili a partire da **macOS 12 Monterey**):
+* **Apple Silicon (`ARM64`):** per Mac con chip **M1, M2, M3, M4** e successivi.
+* **Intel (`x86_64`):** per Mac meno recenti basati su processore **Intel**.
+
+*(Per verificare quale chip monta il tuo Mac, apri il menu **Mela () → Informazioni su questo Mac**).*
+
+**Nota per il primo avvio (Gatekeeper):**
+Trattandosi di software open-source non firmato con certificato Apple Developer, al primo avvio macOS potrebbe bloccare l'apertura:
+1. Fai **Control + Clic** (oppure clic con il tasto destro) sull'icona dell'applicazione nel Finder e scegli **Apri**, poi conferma cliccando nuovamente su **Apri**.
+2. In alternativa, da **Terminale**, esegui: `xattr -cr NomeApplicazione.app`
+
+---
+
+### 🇬🇧 English
+Two pre-compiled macOS builds are available on the **Releases** page (compatible with **macOS 12 Monterey** and later):
+* **Apple Silicon (`ARM64`):** for Macs equipped with **M1, M2, M3, M4** or newer chips.
+* **Intel (`x86_64`):** for older **Intel-based** Macs.
+
+*(To check which processor your Mac has, open the **Apple menu () → About This Mac**).*
+
+**First Launch Note (macOS Gatekeeper):**
+Because this is open-source software not signed with a paid Apple Developer certificate, macOS may block it the first time you open it:
+1. **Control + Click** (or right-click) the app icon in Finder, select **Open**, and click **Open** again in the confirmation dialog.
+2. Alternatively, run this command in **Terminal**: `xattr -cr AppName.app`
 VOCALLOG (macOS Silicon Edition) - MANUALE D'USO / USER MANUAL
 ================================================================================
 Autore / Author: Emanuele - IK1APW / KE2IAU
