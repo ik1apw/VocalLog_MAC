@@ -109,4 +109,5 @@ In the "Language, Voice & QRZ" tab (F4), you can customize the interface:
   files for LoTW, eQSL, or contest submissions.
 - Automatic Backup: every time a database is opened, a timestamped backup 
   copy is automatically saved inside the "Backup_Log" folder.
-================================================================================
+  
+======================================================================
