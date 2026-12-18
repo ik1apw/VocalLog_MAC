@@ -30,7 +30,7 @@ VOCALLOG (macOS Silicon Edition) - MANUALE D'USO / USER MANUAL
 Autore / Author: Emanuele - IK1APW / KE2IAU
 ================================================================================
 
-[ITALIANO]
+### 🇮🇹 Italiano
 
 1. PRESENTAZIONE
  
@@ -86,7 +86,7 @@ scheda "Lingua, Voce & QRZ" (F4) sono disponibili tre impostazioni immediate:
 
 --------------------------------------------------------------------------------
 
-[ENGLISH]
+### 🇬🇧 English
 
 1. OVERVIEW
 
